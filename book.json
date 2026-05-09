@@ -1,0 +1,39 @@
+{
+  "title": "CPS Practice & Advocacy Hub",
+  "description": "The UCF Center for Community Schools' comprehensive guide to building, sustaining, and advancing Community Partnership Schools™ across Florida.",
+  "author": "UCF Center for Community Schools",
+  "language": "en",
+  "gitbook": ">=3.0.0",
+  "root": "./",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "hints",
+    "tabs",
+    "search",
+    "fontsettings",
+    "sharing",
+    "theme-default"
+  ],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true
+    },
+    "sharing": {
+      "facebook": false,
+      "twitter": true,
+      "linkedin": true,
+      "all": ["twitter", "linkedin"]
+    }
+  },
+  "variables": {
+    "org_name": "UCF Center for Community Schools",
+    "ta_request_url": "https://forms.office.com/r/MrK6WjMKN9",
+    "data_glossary_url": "https://ucfccs.my.canva.site/cps-data-glossary",
+    "cert_email": "ccscertteam@ucf.edu",
+    "janet_email": "janet.owen@ucf.edu",
+    "tobey_email": "tobey.gable@chsfl.org"
+  }
+}
